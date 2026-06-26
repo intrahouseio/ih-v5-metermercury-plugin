@@ -36,5 +36,6 @@
     "laststop" : "Stop time",
     "uptime" : "Uptime",
     "error" : "Error",
-    "request" : "On Request"
+    "request" : "On Request",
+    "activate" : "Activate"
 }

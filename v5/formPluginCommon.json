@@ -51,6 +51,12 @@
       "title": "$polldelay",
       "default": 200,
       "type": "number"
+    },
+    {
+      "prop": "retries",
+      "title": "Количество попыток опроса",
+      "default": 3,
+      "type": "number"
     }
   ],
 

@@ -6,9 +6,9 @@
 
   "innerId": 1,
   "hasTryStartState": 1,
-  "linkChstatus": 0,
+  "linkChstatus": 1,
 
-  "share_node_folder_fields": ["addr"],
+  "share_node_folder_fields": ["r","addr"],
 
   "validator": {
     "main": {
@@ -19,7 +19,9 @@
   },
 
   "channel_folder_popup": {
-    "add": [{ "id": "channel_node_folder", "title": "Новый счетчик" }],
+    "add": [
+      { "id": "channel_node_folder", "title": "Новый счетчик 3ф" },
+      { "id": "channel_node_folder_1", "title": "Новый счетчик 1ф" }],
     "copypaste": true,
     "delete": true
   },
@@ -29,10 +31,77 @@
     "delete": false
   },
 
+  "default_channel_node_folder_1": {
+    "foldertype": "node",
+    "chan": "Новый счетчик 1ф",
+    "constant": 1,
+    "ks": 1,
+    "handkti": 1,
+    "handktu": 1,
+    "addr": 10,
+    "password": "111111",
+    "channels": [  
+      {
+        "chan": "P",
+        "note": "Активная мощность, Вт",
+        "devpropname": "P",
+        "order": 10
+      },
+      {
+        "chan": "U",
+        "note": "Напряжение, В",
+        "devpropname": "U",
+        "order": 20
+      },
+      {
+        "chan": "I",
+        "note": "Ток, А",
+        "devpropname": "I",
+        "order": 30
+      },
+      {
+        "chan": "E1",
+        "note": "Энергия тариф 1, кВт·ч",
+        "devpropname": "E1",
+        "order": 40
+      },
+      {
+        "chan": "E2",
+        "note": "Энергия тариф 2, кВт·ч",
+        "devpropname": "E2",
+        "order": 50
+      },
+      {
+        "chan": "E3",
+        "note": "Энергия тариф 3, кВт·ч",
+        "devpropname": "E3",
+        "order": 60
+      },
+      {
+        "chan": "E4",
+        "note": "Энергия тариф 4, кВт·ч",
+        "devpropname": "E4",
+        "order": 70
+      },
+      {
+        "chan": "SN",
+        "note": "Серийный номер",
+        "devpropname": "SN",
+        "order": 80
+      }
+    
+    ]
+  },
+
   "default_channel_node_folder": {
     "foldertype": "node",
-    "chan": "Новый счетчик",
-    "unitid": 1,
+    "chan": "Новый счетчик 3ф",
+    "constant": 1,
+    "ks": 1,
+    "handkti": 1,
+    "handktu": 1,
+    "addr": 10,
+    "password": "111111",
     "channels": [  
       {
         "chan": "P0",
@@ -149,28 +218,172 @@
         "order": 230
       },
       {
+        "chan": "PF0",
+        "note": "Коэффициент мощности по всем фазам",
+        "devpropname": "PF",
+        "order": 240
+      },
+      {
+        "chan": "PF1",
+        "note": "Коэффициент мощности по фазе 1",
+        "devpropname": "PF1",
+        "order": 250
+      },
+      {
+        "chan": "PF2",
+        "note": "Коэффициент мощности по фазе 2",
+        "devpropname": "PF2",
+        "order": 260
+      },
+      {
+        "chan": "PF3",
+        "note": "Коэффициент мощности по фазе 3",
+        "devpropname": "PF3",
+        "order": 270
+      },
+      {
+        "chan": "KU1",
+        "note": "Коэффициент искажения напряжений по фазе 1, %",
+        "devpropname": "KU1",
+        "order": 280
+      },
+      {
+        "chan": "KU2",
+        "note": "Коэффициент искажения напряжений по фазе 2, %",
+        "devpropname": "KU2",
+        "order": 290
+      },
+      {
+        "chan": "KU3",
+        "note": "Коэффициент искажения напряжений по фазе 3, %",
+        "devpropname": "KU3",
+        "order": 300
+      },
+      {
         "chan": "EAP",
-        "note": "Энергия A+  всего, кВт·ч",
+        "note": "Энергия A+ по всем тарифам всего, кВт·ч",
         "devpropname": "EAP",
         "order": 310
       },
       {
         "chan": "EAM",
-        "note": "Энергия A-  всего, кВт·ч",
+        "note": "Энергия A-  по всем тарифам всего, кВт·ч",
         "devpropname": "EAM",
         "order": 320
       },
       {
         "chan": "ERP",
-        "note": "Энергия R+  всего, квар·ч",
+        "note": "Энергия R+ по всем тарифам всего, квар·ч",
         "devpropname": "ERP",
         "order": 330
       },
       {
         "chan": "ERM",
-        "note": "Энергия R-  всего, квар·ч",
+        "note": "Энергия R- по всем тарифам всего, квар·ч",
         "devpropname": "ERM",
         "order": 340
+      },
+      {
+        "chan": "EAP1",
+        "note": "Энергия A+  тариф 1, кВт·ч",
+        "devpropname": "EAP1",
+        "order": 410
+      },
+      {
+        "chan": "EAM1",
+        "note": "Энергия A-  тариф 1, кВт·ч",
+        "devpropname": "EAM1",
+        "order": 420
+      },
+      {
+        "chan": "ERP1",
+        "note": "Энергия R+  тариф 1, квар·ч",
+        "devpropname": "ERP1",
+        "order": 430
+      },
+      {
+        "chan": "ERM1",
+        "note": "Энергия R-  тариф 1, квар·ч",
+        "devpropname": "ERM1",
+        "order": 440
+      },
+      {
+        "chan": "EAP2",
+        "note": "Энергия A+  тариф 2, кВт·ч",
+        "devpropname": "EAP2",
+        "order": 510
+      },
+      {
+        "chan": "EAM2",
+        "note": "Энергия A-  тариф 2, кВт·ч",
+        "devpropname": "EAM2",
+        "order": 520
+      },
+      {
+        "chan": "ERP2",
+        "note": "Энергия R+  тариф 2, квар·ч",
+        "devpropname": "ERP2",
+        "order": 530
+      },
+      {
+        "chan": "ERM2",
+        "note": "Энергия R-  тариф 2, квар·ч",
+        "devpropname": "ERM2",
+        "order": 540
+      },
+      {
+        "chan": "EAP3",
+        "note": "Энергия A+  тариф 3, кВт·ч",
+        "devpropname": "EAP3",
+        "order": 610
+      },
+      {
+        "chan": "EAM3",
+        "note": "Энергия A-  тариф 3, кВт·ч",
+        "devpropname": "EAM3",
+        "order": 620
+      },
+      {
+        "chan": "ERP3",
+        "note": "Энергия R+  тариф 3, квар·ч",
+        "devpropname": "ERP3",
+        "order": 630
+      },
+      {
+        "chan": "ERM3",
+        "note": "Энергия R-  тариф 3, квар·ч",
+        "devpropname": "ERM3",
+        "order": 640
+      },
+      {
+        "chan": "EAP4",
+        "note": "Энергия A+  тариф 4, кВт·ч",
+        "devpropname": "EAP4",
+        "order": 710
+      },
+      {
+        "chan": "EAM4",
+        "note": "Энергия A-  тариф 4, кВт·ч",
+        "devpropname": "EAM4",
+        "order": 720
+      },
+      {
+        "chan": "ERP4",
+        "note": "Энергия R+  тариф 4, квар·ч",
+        "devpropname": "ERP4",
+        "order": 730
+      },
+      {
+        "chan": "ERM4",
+        "note": "Энергия R-  тариф 4, квар·ч",
+        "devpropname": "ERM4",
+        "order": 740
+      },
+      {
+        "chan": "SN",
+        "note": "Серийный номер счетчика",
+        "devpropname": "SN",
+        "order": 850
       }
     ]
   }
