@@ -14,11 +14,12 @@
   "p2": [
     { "prop": "r", "title": "Активировать опрос", "type": "cb" },
     { "prop": "addr", "title": "Серийный номер счетчика", "type": "input"},
+    { "prop": "metertype", "title": "Тип счетчика", "type": "text", "hide": "1==1"},
     { "prop": "password", "title": "Пароль к счетчику (если не задан - используется дефолтный)", "type": "input" },
-    { "prop": "constant", "title": "Постоянная счетчика", "type": "number", "default": 1250},
-    { "prop": "ks", "title": "Коэф-т Кс для мгновенной мощности", "type": "number", "default":1, "min": 1, "max": 2 },
-    { "prop": "handkti", "title": "Коэффициент тока", "type": "number", "default":1 },
-    { "prop": "handktu", "title": "Коэффициент напряжения", "type": "number", "default":1 }
+    { "prop": "constant", "title": "Постоянная счетчика", "type": "number", "default": 1250, "hide" : "data.p2.metertype == '1phase'"},
+    { "prop": "ks", "title": "Коэф-т Кс для мгновенной мощности", "type": "number", "default":1, "min": 1, "max": 2, "hide" : "data.p2.metertype == '1phase'" },
+    { "prop": "handkti", "title": "Коэффициент тока", "type": "number", "default":1 , "hide" : "data.p2.metertype == '1phase'"},
+    { "prop": "handktu", "title": "Коэффициент напряжения", "type": "number", "default":1, "hide" : "data.p2.metertype == '1phase'" }
     
   ],
 

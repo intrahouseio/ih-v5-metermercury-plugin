@@ -8,7 +8,7 @@
   "hasTryStartState": 1,
   "linkChstatus": 1,
 
-  "share_node_folder_fields": ["r","addr"],
+  "share_node_folder_fields": ["r","addr", "metertype"],
 
   "validator": {
     "main": {
@@ -34,7 +34,9 @@
   "default_channel_node_folder_1": {
     "foldertype": "node",
     "chan": "Новый счетчик 1ф",
+    "metertype": "1phase",
     "constant": 1,
+    "r":1,
     "ks": 1,
     "handkti": 1,
     "handktu": 1,
@@ -96,7 +98,9 @@
   "default_channel_node_folder": {
     "foldertype": "node",
     "chan": "Новый счетчик 3ф",
+    "metertype": "3phase",
     "constant": 1,
+    "r":1,
     "ks": 1,
     "handkti": 1,
     "handktu": 1,
@@ -384,6 +388,12 @@
         "note": "Серийный номер счетчика",
         "devpropname": "SN",
         "order": 850
+      },
+      {
+        "chan": "TEMP",
+        "note": "Температура счетчика",
+        "devpropname": "TEMP",
+        "order": 860
       }
     ]
   }

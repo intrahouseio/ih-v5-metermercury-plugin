@@ -36,9 +36,9 @@ module.exports = async function(plugin) {
   }
 
   async function getAndCreateMeterlist() {
-    const devhard = await plugin.devhard.get();
-    // plugin.log('Received devhard data: ' + util.inspect(devhard), 2);
-    meters.createMeterlist(devhard);
+    const channels = await plugin.channels.get();
+     plugin.log('Received devhard data: ' + util.inspect(channels), 2);
+    meters.createMeterlist(channels);
     if (!meters.isEmpty()) {
       plugin.log('INFO: Счетчиков для опроса: ' + meters.list.length, 1);
       meters.list.forEach(meter => {
